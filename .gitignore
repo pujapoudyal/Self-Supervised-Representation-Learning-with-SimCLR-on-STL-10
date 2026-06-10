@@ -1,0 +1,54 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual environments ───────────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ── Jupyter ────────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── Data ───────────────────────────────────────────────────────────────────────
+# STL-10 raw download (~2.5 GB) — do not commit
+data/
+
+# ── Model checkpoints ─────────────────────────────────────────────────────────
+# Pretrained weights can be large; share via release assets or cloud storage
+checkpoints/
+
+# ── Generated results ─────────────────────────────────────────────────────────
+# Figures and plots produced by the notebook
+results/
+
+# ── OS artefacts ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs and profiling ────────────────────────────────────────────────────────
+*.log
+*.prof
+wandb/
+runs/
+
+# ── Notebook generation helper (not part of the public repo) ──────────────────
+gen_notebook.py
+generate_notebook.py

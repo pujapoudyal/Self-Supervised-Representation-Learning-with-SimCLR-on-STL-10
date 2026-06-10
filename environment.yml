@@ -1,0 +1,26 @@
+name: simclr-env
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  # Deep learning (CUDA 11.8 build; adjust cuda version as needed)
+  - pytorch>=2.0.0
+  - torchvision>=0.15.0
+  - pytorch-cuda=11.8
+  # Numerical and ML
+  - numpy>=1.23.0
+  - scikit-learn>=1.1.0
+  # Visualisation
+  - matplotlib>=3.5.0
+  - seaborn>=0.12.0
+  # Utilities
+  - tqdm>=4.64.0
+  # Notebook
+  - notebook>=6.5.0
+  - ipykernel>=6.0.0
+  - pip:
+      - nbformat>=5.7.0
